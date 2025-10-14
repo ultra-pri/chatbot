@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eka Agentic Care - Chatbot</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+     <!-- FontAwesome 6 Pro (Line Duotone) -->
+     <script src="https://kit.fontawesome.com/7206fb6e06.js" crossorigin="anonymous"></script>
+</head>
+<body class="min-h-screen flex items-start justify-center p-0 bg-white sm:items-center sm:p-4 sm:bg-gradient-to-br sm:from-primary/20 sm:via-base-100 sm:to-secondary/20">
+    <div class="chat-container w-full h-screen bg-white sm:max-w-md sm:bg-base-100/80 sm:backdrop-blur sm:glass sm:shadow-xl sm:rounded-2xl overflow-hidden sm:h-auto">
+        <!-- Header -->
+        <header class="chat-header bg-base-100 glass text-base-content px-2 py-3">
+            <div class="flex items-center justify-center w-full relative">
+                <!-- Plus button at start -->
+                <button class="btn btn-ghost btn-circle absolute left-0" aria-label="New chat" onclick="resetToWelcome()">
+                    <i class="fas fa-plus w-4 h-4"></i>
+                </button>
+                
+                <!-- Centered logo and title -->
+                <div class="flex items-center gap-3">
+                    <!-- Eka Logo -->
+                    <i class="fa-kit fa-ekadoc fa-2x text-primary"></i>
+                    <h1 class="text-xl font-bold">Eka Agentic Care</h1>
+                </div>
+                <div class="flex items-center gap-4 ml-8">
+                    <!-- Action icons -->
+                    
+                            <!-- Cross button at end -->
+                <button class="btn btn-ghost btn-circle absolute right-0" aria-label="Close" onclick="resetToWelcome()">
+                    <i class="fas fa-times w-4 h-4"></i>
+                </button>
+            </div>
+        </header>
+    
+
+        <!-- Chat Messages Container -->
+        <main class="chat-container flex-1 overflow-hidden flex flex-col">
+            <div id="chat-box" class="chat-box h-[500px] overflow-y-auto p-4 space-y-4 flex flex-col justify-start">
+                <!-- Messages will be dynamically added here -->
+            </div>
+        </main>
+
+        <!-- Input Section -->
+        <footer class="chat-input p-4 bg-base-200/80 backdrop-blur glass border-t border-base-300">
+            <form id="chat-form" class="flex gap-2">
+                <input 
+                    type="text" 
+                    id="user-input" 
+                    placeholder="Type your message..." 
+                    class="input input-bordered flex-1"
+                    autocomplete="off"
+                >
+                <button
+                    type="submit"
+                    id="send-btn"
+                    class="btn btn-primary btn-circle"
+                    aria-label="Send message"
+                >
+                    <i class="fa-solid fa-arrow-right text-white"></i>
+                </button>
+            </form>
+            <!-- Powered by eka.care -->
+            <div class="powered-by-container text-center mt-4">
+                <img
+                    src="https://cdn.prod.website-files.com/64d0bd8b475d468c8b1aa632/68c3b7dce601f445d83b918b_powered-by-eka-care.svg"
+                    alt="Powered by eka.care"
+                    class="powered-by-image mx-auto max-w-xs"
+                >
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
